@@ -394,6 +394,19 @@
   .abwhy b{display:block;font-weight:800;font-size:1.02rem;line-height:1.55;color:var(--ink)}
   .abwhy p{margin:6px 0 0;font-size:.94rem;line-height:1.8;color:var(--ink-soft)}
 </style>
+  <style>
+    .lp-photo {
+      display: block;
+      width: min(calc(100% - 40px), 760px);
+      height: auto;
+      margin: clamp(24px, 4vw, 48px) auto 0;
+      border-radius: 14px;
+    }
+    .lp-photo--hero { width: min(calc(100% - 40px), 920px); }
+    @media (max-width: 600px) {
+      .lp-photo { width: calc(100% - 32px); border-radius: 10px; }
+    }
+  </style>
 </head>
 <body>
 <header class="nav">
@@ -455,6 +468,7 @@
         </p>
       </div>
     </div>
+    <img class="lp-photo lp-photo--hero" src="./lp-images/hero.webp" width="1440" height="960" alt="経営者との交渉を進めるM&amp;Aアドバイザー" fetchpriority="high" decoding="async">
   </section>
 
   <!-- ============ MARKET ============ -->
@@ -538,6 +552,7 @@
         大きな案件を自分の判断でまとめきりたい方には、一気通貫型を軸にご提案します。
       </p>
     </div>
+    <img class="lp-photo" src="./lp-images/context.webp" width="1200" height="800" alt="成約書類を確認する経営者とアドバイザー" loading="lazy" decoding="async">
   </section>
 
   <!-- ============ WHY ============ -->
@@ -651,6 +666,7 @@
         <div class="fl rv"><span class="ph">STEP 05</span><h3>最終契約・クロージング</h3><p>契約締結と決済。譲渡側の社長にとっては人生の節目であり、その場に立ち会えるのがこの仕事の核心です。</p></div>
       </div>
     </div>
+    <img class="lp-photo" src="./lp-images/detail.webp" width="1200" height="800" alt="デューデリジェンスの資料を確認するアドバイザー" loading="lazy" decoding="async">
   </section>
 
   <!-- ============ FIT ============ -->
