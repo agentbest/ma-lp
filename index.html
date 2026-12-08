@@ -130,6 +130,9 @@
   }
   .brand small{display:block;font-family:var(--mono);font-size:.58rem;letter-spacing:.18em;color:var(--ink-faint);font-weight:600}
   .nav-links{display:flex;align-items:center;gap:26px}
+  /* 12/8 ヘッダーに「記事」を足した。項目を折り返さず、幅が足りない画面ではページ内リンク（#〜）を畳む */
+  .nav-links{gap:20px}.nav-links a{white-space:nowrap}
+  @media (max-width:1180px){.nav-links a[href^="#"]{display:none}}
   .nav-links a{font-size:.86rem;color:var(--ink-soft);font-weight:600}
   .nav-links a:hover{color:var(--ink)}
   .nav-links a.btn-primary,.nav-links a.btn-primary:hover{color:#15130C}
@@ -421,6 +424,7 @@
       <a href="#fit">向き不向き</a>
       <a href="#data">年収データ</a>
       <a href="#faq">よくある質問</a>
+      <a href="https://www.matenshoku.com/career-media/">記事</a>
       <a href="/pickup/">おすすめ企業</a>
       <a href="https://calendly.com/r_matsuoka" target="_blank" rel="noopener" class="btn btn-primary">無料で面談予約</a>
     </nav>
